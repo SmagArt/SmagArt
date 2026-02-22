@@ -1,4 +1,4 @@
-## Hi there 👋
+Всем привет. Осваиваю новые горизонты) Подробности в процессе..
 
 <!--
 **SmagArt/SmagArt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
